@@ -23,7 +23,9 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_LEGACY = ROOT / "MFM v1.4.30.21" / "bin" / "assets"
-DEFAULT_OUTPUT = ROOT / "build" / "mid-fight-masses-mobile-mod"
+# This is deliberately the game's local mods directory: after generation the
+# folder can be zipped as-is, or copied directly beside a FNF executable.
+DEFAULT_OUTPUT = ROOT / "mods" / "Mid-Fight-Masses"
 
 # These are the songs authored for this distribution.  Vanilla songs are not
 # copied: the current FNF asset submodule already provides its own current data.

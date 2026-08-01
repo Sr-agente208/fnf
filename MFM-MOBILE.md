@@ -39,9 +39,11 @@ Este repositório agora contém o código-fonte do **Friday Night Funkin' v0.8.4
 python3 tools/migrate_mfm_legacy.py
 ```
 
-O comando gera `build/mid-fight-masses-mobile-mod/`, um pacote de mod com charts FNF 2.x e áudio para **Tutorial-Remix, Gospel, Parish, Worship, Zavodila e Casanova**. Ele reproduz as regras do importador oficial de charts legados: lanes, sustains, BPM e mudanças de foco de câmera.
+O comando gera `mods/Mid-Fight-Masses/`, uma pasta pronta para compactar ou extrair diretamente na pasta `mods` do FNF. Ela contém charts FNF 2.x e áudio para **Tutorial-Remix, Gospel, Parish, Worship, Zavodila e Casanova**. Ele reproduz as regras do importador oficial de charts legados: lanes, sustains, BPM e mudanças de foco de câmera.
 
-Instale a pasta gerada no diretório `mods` criado pelo aplicativo:
+Copie ou extraia a pasta inteira `Mid-Fight-Masses` no diretório `mods` criado pelo aplicativo. O guia rápido de estrutura e de criação do ZIP está em [`mods/README.md`](mods/README.md).
+
+No Android, o destino é:
 
 ```text
 /sdcard/Android/obb/com.sragente208.mfmmobile/mods/
@@ -49,7 +51,7 @@ Instale a pasta gerada no diretório `mods` criado pelo aplicativo:
 
 Os vídeos/cenas, sprites customizados, estágios, diálogo, crossfades e notas especiais não são incluídos no pacote gerado. Como fallback seguro para Android, os charts usam BF/GF/Dad e o palco padrão; abra-os no Chart Editor da versão atual para completar os personagens e eventos. Os vocais do mod antigo são uma única faixa mixada e são anexados uma vez ao BF para evitar reprodução dupla — separe-os antes da publicação final.
 
-O conversor não altera `MFM v1.4.30.21/`: esse diretório permanece como arquivo de referência. Os assets de áudio copiados ao diretório `build/` são ignorados pelo Git.
+O conversor não altera `MFM v1.4.30.21/`: esse diretório permanece como arquivo de referência. Os assets de áudio e charts copiados para `mods/Mid-Fight-Masses/` são ignorados pelo Git.
 
 ## Testes recomendados em aparelho
 
